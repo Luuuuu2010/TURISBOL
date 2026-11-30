@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #f8f9f7;
+}
+
+header {
+    background: white;
+    padding: 22px 50px;
+    border-bottom: 4px solid #16834b;
+}
+
+header h1 {
+    color: #16834b;
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 3px rgba(0,0,0,0.15);
+}
+
+header p {
+    color: #d62828;
+    font-size: 13px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.portada {
+    min-height: 440px;
+    background-color: #173d2b;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    padding: 55px 7%;
+}
+
+.texto-portada {
+    max-width: 480px;
+    color: white;
+}
+
+.texto-portada h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.texto-portada p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.texto-portada a {
+    display: inline-block;
+    background: white;
+    color: #16834b;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.imagen-portada {
+    width: 45%;
+    max-width: 520px;
+    height: 290px;
+    background: white;
+    padding: 8px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.25);
+}
+
+.imagen-portada img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+section {
+    padding: 65px 7%;
+}
+
+section h2 {
+    color: #16834b;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+section > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-bottom: 18px;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.tarjeta h3 {
+    color: #16834b;
+    margin: 15px 10px 8px;
+}
+
+.tarjeta p {
+    color: #666;
+}
+
+.guias {
+    background: #eaf4ed;
+}
+
+form {
+    background: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    background: #16834b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #106638;
+}
+
+.gastronomia {
+    background: white;
+}
+
+.cultura {
+    background: #f1f1f1;
+}
+
+.cultura p {
+    max-width: 750px;
+    margin: 20px auto 0;
+    line-height: 1.8;
+}
+
+.planificar {
+    background: #eaf4ed;
+}
+
+footer {
+    background: #173d2b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+@media (max-width: 800px) {
+    .portada {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagen-portada {
+        width: 100%;
+    }
+
+    .contenedor-tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    .contenedor-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .portada {
+        padding: 35px 20px;
+    }
+
+    .texto-portada h2 {
+        font-size: 34px;
+    }
+
+    .imagen-portada {
+        height: 220px;
+    }
+}

@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de administración - TURISBOL</title>
+    <link rel="stylesheet" href="panel-admin.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h1>TURISBOL</h1>
+        <p class="subtitulo">ADMINISTRACIÓN</p>
+
+        <nav>
+            <button class="opcion activa" data-seccion="inicio">Inicio</button>
+            <button class="opcion" data-seccion="registrar">Registrar guías</button>
+            <button class="opcion" data-seccion="guias">Administrar guías</button>
+            <button class="opcion" data-seccion="viajes">Solicitudes de viaje</button>
+        </nav>
+
+        <a href="login.html" class="cerrar">Cerrar sesión</a>
+    </aside>
+
+    <main class="contenido">
+
+        <section id="inicio" class="seccion">
+            <h2>¡Bienvenido, administrador!</h2>
+            <p class="descripcion">Gestiona la información turística de TURISBOL.</p>
+
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <h3>Guías turísticos</h3>
+                    <p>Registra y administra los guías de Bolivia.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Solicitudes de viaje</h3>
+                    <p>Consulta los viajes planificados por los usuarios.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Administración</h3>
+                    <p>Mantén actualizada la información de TURISBOL.</p>
+                </div>
+            </div>
+
+            <div class="bienvenida">
+                <h3>Panel de control</h3>
+                <p>Desde aquí podrás gestionar los guías turísticos y revisar las solicitudes de viaje recibidas.</p>
+            </div>
+        </section>
+
+        <section id="registrar" class="seccion" hidden>
+            <h2>Registrar nuevo guía</h2>
+            <p class="descripcion">Completa los datos para añadir un guía turístico.</p>
+
+            <form id="formulario-guia">
+                <label for="nombre-guia">Nombre completo</label>
+                <input type="text" id="nombre-guia" placeholder="Nombre del guía" required>
+
+                <label for="departamento-guia">Departamento</label>
+                <select id="departamento-guia" required>
+                    <option value="">Selecciona un departamento</option>
+                    <option>Chuquisaca</option>
+                    <option>La Paz</option>
+                    <option>Santa Cruz</option>
+                    <option>Cochabamba</option>
+                    <option>Oruro</option>
+                    <option>Potosí</option>
+                    <option>Tarija</option>
+                    <option>Beni</option>
+                    <option>Pando</option>
+                </select>
+
+                <label for="idioma-guia">Idioma</label>
+                <select id="idioma-guia" required>
+                    <option value="">Selecciona un idioma</option>
+                    <option>Español</option>
+                    <option>Inglés</option>
+                    <option>Portugués</option>
+                    <option>Francés</option>
+                    <option>Quechua</option>
+                    <option>Aymara</option>
+                </select>
+
+                <label for="recorrido-guia">Tipo de recorrido</label>
+                <select id="recorrido-guia" required>
+                    <option value="">Selecciona un recorrido</option>
+                    <option>Cultural</option>
+                    <option>Aventura</option>
+                    <option>Naturaleza</option>
+                    <option>Histórico</option>
+                </select>
+
+                <label for="telefono-guia">Teléfono</label>
+                <input type="tel" id="telefono-guia" placeholder="Número de contacto" required>
+
+                <button type="submit">Registrar guía</button>
+            </form>
+
+            <div id="mensaje-guia"></div>
+        </section>
+
+        <section id="guias" class="seccion" hidden>
+            <h2>Administrar guías</h2>
+            <p class="descripcion">Consulta los guías turísticos registrados.</p>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Departamento</th>
+                            <th>Idioma</th>
+                            <th>Recorrido</th>
+                            <th>Teléfono</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-guias">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="viajes" class="seccion" hidden>
+            <h2>Solicitudes de viaje</h2>
+            <p class="descripcion">Aquí aparecerán los viajes planificados por los usuarios.</p>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Destino</th>
+                            <th>Fecha</th>
+                            <th>Personas</th>
+                            <th>Duración</th>
+                            <th>Presupuesto</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-viajes">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="panel-admin.js"></script>
+</body>
+</html>

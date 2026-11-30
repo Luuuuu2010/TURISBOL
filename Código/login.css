@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.contenedor {
+    display: flex;
+    min-height: 100vh;
+}
+
+.panel-izquierdo {
+    width: 50%;
+    background: white;
+    padding: 40px;
+}
+
+header h1 {
+    color: #16834b;
+    font-size: 45px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #d62828;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+.bienvenida h2,
+.tarjeta h3 {
+    color: #16834b;
+}
+
+.bienvenida {
+    margin: 35px 0;
+}
+
+.opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tarjeta {
+    background: #f5f5f5;
+    padding: 18px;
+    border-left: 4px solid #16834b;
+    border-radius: 8px;
+}
+
+.tarjeta a {
+    display: inline-block;
+    background: #d62828;
+    color: white;
+    padding: 8px 18px;
+    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.panel-imagen {
+    width: 50%;
+    height: 100vh;
+}
+
+.panel-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
